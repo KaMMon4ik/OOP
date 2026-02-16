@@ -1,0 +1,61 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\OOP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{039569F2-2891-4448-B40A-976C5F83D98F}|OOP\\OOP.vcxproj|C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\OOP\\OOP\\main_1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{039569F2-2891-4448-B40A-976C5F83D98F}|OOP\\OOP.vcxproj|solutionrelative:OOP\\main_1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{039569F2-2891-4448-B40A-976C5F83D98F}|OOP\\OOP.vcxproj|C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\OOP\\OOP\\main_2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{039569F2-2891-4448-B40A-976C5F83D98F}|OOP\\OOP.vcxproj|solutionrelative:OOP\\main_2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "main_2.cpp",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\OOP\\OOP\\main_2.cpp",
+              "RelativeDocumentMoniker": "OOP\\main_2.cpp",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\OOP\\OOP\\main_2.cpp",
+              "RelativeToolTip": "OOP\\main_2.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-12T07:56:51.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main_1.cpp",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\OOP\\OOP\\main_1.cpp",
+              "RelativeDocumentMoniker": "OOP\\main_1.cpp",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\OOP\\OOP\\main_1.cpp",
+              "RelativeToolTip": "OOP\\main_1.cpp",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-12T07:23:50.321Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

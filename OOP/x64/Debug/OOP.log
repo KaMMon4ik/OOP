@@ -1,0 +1,5 @@
+﻿  main_1.cpp
+C:\Users\Арсений\source\repos\OOP\OOP\main_1.cpp(14,79): warning C4244: аргумент: преобразование "double" в "float", возможна потеря данных
+C:\Users\Арсений\source\repos\OOP\OOP\main_1.cpp(33,28): warning C4305: инициализация: усечение из "double" в "float"
+C:\Users\Арсений\source\repos\OOP\OOP\main_1.cpp(64,6): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+  OOP.vcxproj -> C:\Users\Арсений\source\repos\OOP\x64\Debug\OOP.exe
